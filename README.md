@@ -12,8 +12,8 @@ Two MIDI mappings that let a Vestax VCI-400 run four decks in Algoriddim's djay 
 
 ## The two files
 
-- **Vestax VCI-400 Four Decks** (tested): the A/C and B/D switches pick which deck each side controls. Play, cue, hot cues, the jog, pitch, loops and pads follow the switch. All four mixer channels work. The pads keep djay's usual effects and loops.
-- **Vestax VCI-400 Four Decks Stems** (untested): the same, except the top row of four pads on each side (the effect pads) toggles Neural Mix stems instead of effects: drums, bass, melody, vocals, left to right, on the deck that side controls. The row below (bounce loops) and the small pads are unchanged. I never ran this file on the controller. If it doesn't work, use the first one.
+- **[Vestax VCI-400 Four Decks](Vestax%20VCI-400%20Four%20Decks.djayMidiMapping)** (tested): the A/C and B/D switches pick which deck each side controls. Play, cue, hot cues, the jog, pitch, loops and pads follow the switch. All four mixer channels work. The pads keep djay's usual effects and loops.
+- **[Vestax VCI-400 Four Decks Stems](Vestax%20VCI-400%20Four%20Decks%20Stems.djayMidiMapping)** (untested): the same, except the top row of four pads on each side (the effect pads) toggles Neural Mix stems instead of effects: drums, bass, melody, vocals, left to right, on the deck that side controls. The row below (bounce loops) and the small pads are unchanged. I never ran this file on the controller. If it doesn't work, use the first one.
 
 ## Install
 
@@ -31,7 +31,7 @@ To install by hand, quit djay and copy the file into `Music/djay/MIDI Mappings/`
 
 ## Rebuilding
 
-`make_four_deck.py` builds both files from djay's own VCI-400 mapping, after you save an editable copy in djay (Settings, MIDI, Edit). The options are at the top of the file:
+[`make_four_deck.py`](make_four_deck.py) builds both files from djay's own VCI-400 mapping, after you save an editable copy in djay (Settings, MIDI, Edit). The options are at the top of the file:
 
 ```
 python3 make_four_deck.py "Vestax VCI-400 Edit.djayMidiMapping" out.djayMidiMapping --stems=four --uuid --no-logo   # the Stems file; --stems=none for the other
