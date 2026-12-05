@@ -6,7 +6,7 @@ Two MIDI mappings that let a Vestax VCI-400 run four decks in Algoriddim's djay 
 
 ![Vestax VCI-400](vci-400.jpg)
 
-**Shared as is. No support.** I made these for my own controller and no longer own it. I won't answer questions, fix bugs or update them for new djay versions. Issues and pull requests are off. If it breaks, fork it.
+**Shared as is. No support.** I made these for my own controller and no longer own it. I won't answer questions, fix bugs or update them for new djay versions. Issues are off, and I won't review pull requests. If it breaks, fork it.
 
 **Not affiliated** with Vestax, Algoriddim or anyone else. Vestax, VCI-400, djay and Neural Mix are their owners' trademarks. Both files are edits of the VCI-400 mapping built into djay.
 
